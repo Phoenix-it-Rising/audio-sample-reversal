@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(wav_reverse CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(wav_reverse wav_reverse.cpp)
+add_executable(reverse_bench reverse_bench.cpp)
